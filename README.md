@@ -1,4 +1,4 @@
-# the Advent of Code 2026 challenges
+# Advent of Code 2026
 
 ## Day 1
 
