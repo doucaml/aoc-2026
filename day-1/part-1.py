@@ -6,7 +6,7 @@ from utils import get_file_content
 ids_dict = {}
 
 dir_path = Path(__file__).resolve().parent
-content = get_file_content(dir_path / "./input.txt")
+content = get_file_content(dir_path / "input.txt")
 
 id_list = [int(i) for i in content.splitlines()]
 
